@@ -3,7 +3,7 @@
 <meta name="theme-color" content="#0a0014">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <style>
-:root{--bg:#160d24;--p:#c2338f;--v:#8b5cf6;--g:#ffd23f;--sc:#ffd23f;--t:#fbe9ff;--hb:1px solid #ff2bd666;--c1:#1d0638;--c2:#0a0014;--ub:#ff2bd6;--ub2:#9d4dff;--ubr:#ff6be4;--ab:#3b0a5c;--ab2:#1c0630;--abr:#ff2bd6;--hd:#1a0530;--hd2:#0a0014;--ac:#ff2bd6;--inbg:#150524;--intx:#fbe9ff;--ph:#b88ad6;--bi:#fbe9ff;--bon:#fff;--dlg:#12031f}
+:root{--bg:#1c1033;--p:#ffd23f;--v:#7b4fc9;--g:#ffd23f;--sc:#fff1a8;--t:#f7efff;--hb:0;--c1:#2a1752;--c2:#160b2e;--ub:#e8467f;--ub2:#c22d66;--ubr:#ffd23f;--ab:#7b4fc9;--ab2:#553097;--abr:#b99af0;--hd:#6a35b0;--hd2:#4a2383;--ac:#e8467f;--inbg:#241244;--intx:#f7efff;--ph:#b9a1dc;--bi:#f7efff;--bon:#1c1033;--dlg:#211040}
 *{box-sizing:border-box;margin:0}
 html,body{height:100%;color:var(--t);font-family:"Trebuchet MS",system-ui,sans-serif}
 body{display:flex;flex-direction:column;background:var(--bg);padding-top:env(safe-area-inset-top)}
@@ -108,6 +108,17 @@ button,input,textarea,select,dialog{outline:none}
 .du{display:block;font-size:11px;opacity:.75;margin-top:5px;line-height:1}
 .tx{width:34px;height:34px;border-radius:10px;border:1px solid #fff3;background:none;color:inherit;display:flex;align-items:center;justify-content:center;flex:none}.tx svg{width:18px;height:18px}.tx.on{background:#ffffff26}
 .vt{display:none;margin-top:8px;padding-top:8px;border-top:1px solid #fff3}.vt.show{display:block}
+
+/* цирк Джекса */
+#set .row button.ok,#ed .row button.ok{color:#1c1033;font-weight:700}
+header{position:relative;z-index:2;background:repeating-linear-gradient(90deg,var(--hd) 0 28px,var(--hd2) 28px 56px);padding-bottom:14px}
+header::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;background:radial-gradient(circle at 14px 0,var(--g) 11px,#0000 12px) 0 0/28px 12px;pointer-events:none}
+h1{font-family:"Trebuchet MS",system-ui,sans-serif;font-weight:800;color:var(--g);text-shadow:2px 2px 0 #c22d66,4px 4px 0 #0006}
+header img{border-radius:50%;box-shadow:0 0 0 3px #e8467f}
+#st{color:var(--sc);text-shadow:0 1px 2px #000}
+#log{padding-top:22px;background:radial-gradient(circle,#ffd23f26 2px,#0000 3px) 0 0/44px 44px,radial-gradient(circle,#e8467f26 2px,#0000 3px) 22px 22px/44px 44px,repeating-conic-gradient(from 0deg at 50% -10%,var(--c1) 0 6deg,var(--c2) 6deg 12deg)}
+.ic{background:#1c103399;border:2px solid var(--g);color:var(--g)}
+form{border-top:4px dashed var(--g)}
 </style></head><body>
 <script src="config.js"></script>
 <script src="push.js"></script>
