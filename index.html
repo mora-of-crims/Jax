@@ -324,3 +324,6 @@ applyTh();render();
 if(L('pin')){const l=$('#lock');l.style.display='flex';$('#lk').oninput=e=>{if(e.target.value.length==4){if(e.target.value==L('pin')){l.style.display='none';maybeFirst()}else{e.target.value='';e.target.placeholder='Неверно'}}}}else maybeFirst();
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
+
+
+
